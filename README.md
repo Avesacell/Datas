@@ -1,4 +1,4 @@
-# Topmarkpro Data Analytics Portfolio
+# Topmarkpro Data Analytics 
 
 Three research-grade analytics projects on real, public data, and one formal verification project in Lean 4. Each one starts with a question and states its limits.
 
