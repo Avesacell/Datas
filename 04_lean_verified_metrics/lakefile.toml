@@ -1,0 +1,5 @@
+name = "AnalyticsProofs"
+defaultTargets = ["AnalyticsProofs"]
+
+[[lean_lib]]
+name = "AnalyticsProofs"
